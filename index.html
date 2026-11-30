@@ -142,4 +142,1428 @@
       border-color: var(--primary);
     }
 
-    .nav-pill
+    .nav-pill.done {
+      border-color: var(--success);
+      color: var(--success);
+      background: var(--success-light);
+    }
+
+    .nav-pill.active.done {
+      background: var(--success);
+      color: #fff;
+    }
+
+    .container {
+      max-width: 920px;
+      margin: 20px auto 0;
+      padding: 0 16px;
+    }
+
+    .card {
+      background: var(--surface);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      padding: 24px;
+      margin-bottom: 20px;
+      border: 1px solid rgba(214, 211, 209, 0.85);
+    }
+
+    .module {
+      display: none;
+      animation: fadeIn 0.25s ease;
+    }
+
+    .module.active {
+      display: block;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(6px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    h1 {
+      font-size: 1.52rem;
+      line-height: 1.25;
+      margin-bottom: 10px;
+      color: var(--primary-dark);
+    }
+
+    h2 {
+      font-size: 1.28rem;
+      margin-bottom: 12px;
+      color: var(--primary-dark);
+    }
+
+    h3 {
+      font-size: 1.06rem;
+      margin: 16px 0 8px;
+    }
+
+    p {
+      margin-bottom: 12px;
+    }
+
+    ul, ol {
+      margin: 8px 0 14px 20px;
+    }
+
+    li {
+      margin-bottom: 6px;
+    }
+
+    .time-tag {
+      display: inline-block;
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: var(--accent);
+      background: var(--accent-light);
+      padding: 4px 10px;
+      border-radius: 8px;
+      margin-bottom: 10px;
+    }
+
+    .callout {
+      background: var(--surface-soft);
+      border-left: 4px solid var(--primary);
+      padding: 14px 16px;
+      border-radius: 0 12px 12px 0;
+      margin: 14px 0;
+    }
+
+    .callout.warn {
+      border-left-color: var(--warning);
+      background: var(--warning-light);
+    }
+
+    .callout.danger {
+      border-left-color: var(--danger);
+      background: var(--danger-light);
+    }
+
+    .callout.success {
+      border-left-color: var(--success);
+      background: var(--success-light);
+    }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 14px;
+      margin: 14px 0;
+    }
+
+    .info-box {
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 14px;
+    }
+
+    .info-box strong {
+      display: block;
+      font-size: 1.02rem;
+      margin-bottom: 6px;
+      color: var(--primary-dark);
+    }
+
+    .interactive-zone {
+      background: #fafaf9;
+      border: 2px dashed #f59e0b;
+      border-radius: var(--radius);
+      padding: 18px;
+      margin-top: 18px;
+    }
+
+    .interactive-title {
+      font-weight: 800;
+      font-size: 1.05rem;
+      color: var(--primary-dark);
+      margin-bottom: 8px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      background: var(--primary);
+      color: #fff;
+      border: none;
+      border-radius: 10px;
+      padding: 10px 18px;
+      min-height: 44px;
+      font-size: 0.95rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background 0.2s, transform 0.1s;
+    }
+
+    .btn:hover {
+      background: var(--primary-dark);
+    }
+
+    .btn:active {
+      transform: scale(0.98);
+    }
+
+    .btn-secondary {
+      background: #e7e5e4;
+      color: var(--text);
+    }
+
+    .btn-secondary:hover {
+      background: #d6d3d1;
+    }
+
+    .btn-success {
+      background: var(--success);
+    }
+
+    .btn-success:hover {
+      background: #047857;
+    }
+
+    .btn-sm {
+      padding: 8px 14px;
+      min-height: 44px;
+      font-size: 0.88rem;
+      border-radius: 9px;
+    }
+
+    .nav-footer {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      margin-top: 22px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      flex-wrap: wrap;
+    }
+
+    .input-field {
+      width: 100%;
+      padding: 11px 14px;
+      min-height: 44px;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      font-size: 1rem;
+      margin: 8px 0 12px;
+    }
+
+    /* Ментальная карта */
+    .mindmap-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 10px;
+      margin: 12px 0;
+    }
+
+    .mm-node {
+      background: var(--surface);
+      border: 2px solid var(--border);
+      border-radius: 12px;
+      padding: 12px;
+      min-height: 44px;
+      text-align: left;
+      cursor: pointer;
+      transition: all 0.18s;
+      font-family: inherit;
+      color: var(--text);
+    }
+
+    .mm-node:hover {
+      border-color: var(--primary);
+      background: #fffbeb;
+    }
+
+    .mm-node.active {
+      border-color: var(--primary);
+      background: var(--primary-light);
+      box-shadow: 0 3px 12px rgba(180, 83, 9, 0.14);
+    }
+
+    .mm-node-title {
+      font-weight: 800;
+      font-size: 0.94rem;
+      color: var(--primary-dark);
+      margin-bottom: 4px;
+    }
+
+    .mm-node-sub {
+      font-size: 0.81rem;
+      color: var(--text-muted);
+    }
+
+    /* Карточки выбора */
+    .sort-item {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 14px;
+      margin-bottom: 10px;
+    }
+
+    .sort-item-text {
+      margin-bottom: 10px;
+      font-size: 0.95rem;
+    }
+
+    .sort-buttons {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+    }
+
+    .choice-btn {
+      background: var(--surface-soft);
+      color: var(--text);
+      border: 1px solid var(--border);
+      padding: 8px 14px;
+      min-height: 44px;
+      border-radius: 9px;
+      font-size: 0.88rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.15s;
+    }
+
+    .choice-btn:hover {
+      background: #e7e5e4;
+    }
+
+    .choice-btn.selected {
+      background: var(--primary);
+      color: #fff;
+      border-color: var(--primary);
+    }
+
+    .choice-btn.correct {
+      background: var(--success);
+      color: #fff;
+      border-color: var(--success);
+    }
+
+    .choice-btn.wrong {
+      background: var(--danger);
+      color: #fff;
+      border-color: var(--danger);
+    }
+
+    /* SVG сцены */
+    .svg-box {
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 12px;
+      margin: 12px 0;
+      text-align: center;
+      overflow-x: auto;
+    }
+
+    .svg-box svg {
+      max-width: 100%;
+      height: auto;
+      display: block;
+      margin: 0 auto;
+    }
+
+    /* Мастерская (Модуль 3) */
+    .workshop-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(275px, 1fr));
+      gap: 16px;
+      align-items: start;
+      margin-top: 10px;
+    }
+
+    .mission-badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+
+    .m-badge {
+      font-size: 0.82rem;
+      font-weight: 700;
+      padding: 5px 11px;
+      border-radius: 8px;
+      background: #e7e5e4;
+      color: var(--text-muted);
+    }
+
+    .m-badge.solved {
+      background: var(--success-light);
+      color: #065f46;
+    }
+
+    .telemetry-panel {
+      background: #1c1917;
+      color: #f5f5f4;
+      font-family: "Courier New", Courier, monospace;
+      padding: 12px 14px;
+      border-radius: 12px;
+      font-size: 0.86rem;
+      line-height: 1.6;
+      margin-top: 10px;
+    }
+
+    .telemetry-panel strong {
+      color: #fbbf24;
+    }
+
+    /* Конструктор последовательности */
+    .order-pool {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+
+    .order-chip {
+      background: var(--surface);
+      border: 1px solid var(--primary);
+      color: var(--primary-dark);
+      padding: 9px 14px;
+      min-height: 44px;
+      border-radius: 10px;
+      font-weight: 600;
+      font-size: 0.88rem;
+      cursor: pointer;
+      text-align: left;
+      transition: all 0.15s;
+    }
+
+    .order-chip:hover {
+      background: var(--primary-light);
+    }
+
+    .order-slot {
+      background: var(--surface);
+      border: 2px dashed var(--border);
+      border-radius: 10px;
+      padding: 10px 14px;
+      margin-bottom: 8px;
+      font-size: 0.92rem;
+      color: var(--text-muted);
+      font-weight: 600;
+    }
+
+    .order-slot.filled {
+      border-style: solid;
+      border-color: var(--primary);
+      color: var(--text);
+      background: #fff;
+    }
+
+    /* Тест */
+    .quiz-q {
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 16px;
+      margin-bottom: 14px;
+    }
+
+    .quiz-opt {
+      display: block;
+      width: 100%;
+      text-align: left;
+      padding: 11px 14px;
+      min-height: 44px;
+      margin-top: 8px;
+      border: 1px solid var(--border);
+      border-radius: 9px;
+      background: var(--surface);
+      color: var(--text);
+      cursor: pointer;
+      font-size: 0.93rem;
+      transition: all 0.15s;
+    }
+
+    .quiz-opt:hover {
+      border-color: var(--primary);
+    }
+
+    .quiz-opt.selected {
+      border-color: var(--primary);
+      background: var(--primary-light);
+      font-weight: 600;
+    }
+
+    .quiz-opt.correct {
+      border-color: var(--success);
+      background: var(--success-light);
+      color: #065f46;
+      font-weight: 700;
+    }
+
+    .quiz-opt.wrong {
+      border-color: var(--danger);
+      background: var(--danger-light);
+      color: #991b1b;
+    }
+
+    .quiz-explain {
+      display: none;
+      margin-top: 10px;
+      padding: 9px 12px;
+      border-radius: 8px;
+      font-size: 0.87rem;
+      background: var(--warning-light);
+      border-left: 3px solid var(--warning);
+      color: #78350f;
+    }
+
+    /* Карточка результата */
+    .cert-box {
+      border: 3px solid var(--primary);
+      background: linear-gradient(135deg, #ffffff 0%, #fef3c7 100%);
+      border-radius: 18px;
+      padding: 24px;
+      text-align: center;
+      margin-top: 18px;
+    }
+
+    .cert-date-badge {
+      display: inline-block;
+      background: var(--accent-light);
+      color: var(--accent);
+      font-weight: 700;
+      font-size: 0.92rem;
+      padding: 5px 14px;
+      border-radius: 999px;
+      margin: 6px 0 4px;
+    }
+
+    .cert-grade {
+      display: inline-block;
+      font-size: 1.55rem;
+      font-weight: 800;
+      color: var(--success);
+      background: var(--success-light);
+      padding: 8px 24px;
+      border-radius: 12px;
+      margin: 12px 0;
+    }
+
+    .feedback {
+      margin-top: 10px;
+      font-weight: 600;
+      font-size: 0.93rem;
+    }
+
+    @media (max-width: 600px) {
+      .card { padding: 16px; }
+      h1 { font-size: 1.32rem; }
+      h2 { font-size: 1.16rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="topbar-row">
+        <span class="badge">Труд (технология) • 5 класс</span>
+        <span class="date-pill">Дата: 30.11.2026</span>
+        <span class="timer-box" id="timerDisplay">Время: 00:00 / 45:00</span>
+      </div>
+      <div class="progress-track">
+        <div class="progress-fill" id="progressBar"></div>
+      </div>
+      <nav class="nav-pills" id="navPills">
+        <button class="nav-pill active" onclick="goToStep(0)">Старт</button>
+        <button class="nav-pill" onclick="goToStep(1)">1. Отделка древесины</button>
+        <button class="nav-pill" onclick="goToStep(2)">2. Декорирование</button>
+        <button class="nav-pill" onclick="goToStep(3)">3. Мастерская и ТБ</button>
+        <button class="nav-pill" onclick="goToStep(4)">4. Итоговый контроль</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <!-- ШАГ 0: ВВЕДЕНИЕ -->
+    <section class="module active" id="step-0">
+      <div class="card">
+        <span class="time-tag">Самостоятельный урок • 45 минут • 30 ноября 2026 г.</span>
+        <h1>Технологии отделки изделий из древесины. Декорирование древесины</h1>
+        <p>Когда деревянная шкатулка, разделочная доска или подставка уже выпилена и собрана, работа мастера ещё не закончена! Без завершающей <strong>отделки</strong> дерево останется шершавым, быстро впитает влагу, испачкается и растрескается. А с помощью <strong>декорирования</strong> обычную заготовку можно превратить в настоящее произведение искусства.</p>
+        <p>На этом уроке ты изучишь правила подготовки и отделки древесины, познакомишься с 4 способами художественного декорирования, выполнишь 2 заказа в виртуальной мастерской и проверишь свои знания в итоговом тесте.</p>
+
+        <div class="callout">
+          <strong>План работы на урок (45 минут):</strong><br />
+          1. Изучить правила шлифования, прозрачную и непрозрачную отделку по ментальной карте.<br />
+          2. Познакомиться с выжиганием, росписью, резьбой и декупажем в интерактивном атласе.<br />
+          3. Выполнить 2 заказа в виртуальной SVG-мастерской, собрать порядок отделки и пройти тест (8 вопросов).
+        </div>
+
+        <label for="studentNameInput"><strong>Введи фамилию, имя и класс перед началом:</strong></label>
+        <input type="text" id="studentNameInput" class="input-field" placeholder="Например: Кузнецов Иван, 5-А" />
+
+        <div class="nav-footer">
+          <span></span>
+          <button class="btn" onclick="startLesson()">Начать урок →</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ШАГ 1: ПОДГОТОВКА И ВИДЫ ОТДЕЛКИ ДРЕВЕСИНЫ -->
+    <section class="module" id="step-1">
+      <div class="card">
+        <span class="time-tag">Модуль 1 • Рекомендуемое время: 11 минут</span>
+        <h2>1. Подготовка поверхности и виды отделки древесины</h2>
+        <p><strong>Отделка изделий из древесины</strong> — это завершающий этап обработки, который решает сразу две задачи:</p>
+        <ul>
+          <li><strong>Защитную:</strong> предохраняет дерево от влаги, загрязнений, рассыхания, гниения и жучков.</li>
+          <li><strong>Эстетическую:</strong> делает поверхность идеально гладкой, красивой и подчёркивает природный рисунок волокон — <strong>текстуру древесины</strong>.</li>
+        </ul>
+
+        <div class="callout warn">
+          <strong>Главное правило подготовки — шлифование строго ВДОЛЬ волокон!</strong><br />
+          Перед покраской, выжиганием или лакированием заготовку зачищают <strong>шлифовальной шкуркой (наждачной бумагой)</strong>, закреплённой на деревянном бруске. Сначала используют крупнозернистую шкурку, затем — мелкозернистую. Двигаться нужно <em>только вдоль волокон</em>, иначе на дереве останутся глубокие поперечные царапины, которые станут ещё заметнее под лаком!
+        </div>
+
+        <div class="svg-box">
+          <svg viewBox="0 0 500 120" style="max-width:500px;">
+            <!-- Вдоль волокон (верно) -->
+            <rect x="20" y="22" width="205" height="62" rx="8" fill="#fde68a" stroke="#b45309" stroke-width="2" />
+            <path d="M 24 38 Q 120 32 220 38 M 24 53 Q 120 59 220 53 M 24 68 Q 120 63 220 68" fill="none" stroke="#d97706" stroke-width="1.6" />
+            <line x1="55" y1="53" x2="185" y2="53" stroke="#059669" stroke-width="3.5" />
+            <polygon points="55,47 45,53 55,59" fill="#059669" />
+            <polygon points="185,47 195,53 185,59" fill="#059669" />
+            <text x="122" y="106" font-size="12" font-weight="bold" text-anchor="middle" fill="#059669">✓ ВДОЛЬ волокон (гладко)</text>
+
+            <!-- Поперёк волокон (ошибка) -->
+            <rect x="275" y="22" width="205" height="62" rx="8" fill="#fde68a" stroke="#b45309" stroke-width="2" />
+            <path d="M 279 38 Q 375 32 475 38 M 279 53 Q 375 59 475 53 M 279 68 Q 375 63 475 68" fill="none" stroke="#d97706" stroke-width="1.6" />
+            <line x1="330" y1="28" x2="330" y2="78" stroke="#dc2626" stroke-width="2" stroke-dasharray="3,2" />
+            <line x1="378" y1="28" x2="378" y2="78" stroke="#dc2626" stroke-width="3.5" />
+            <polygon points="372,30 378,20 384,30" fill="#dc2626" />
+            <polygon points="372,76 378,86 384,76" fill="#dc2626" />
+            <line x1="425" y1="28" x2="425" y2="78" stroke="#dc2626" stroke-width="2" stroke-dasharray="3,2" />
+            <text x="378" y="106" font-size="12" font-weight="bold" text-anchor="middle" fill="#dc2626">✗ ПОПЕРЁК волокон (царапины)</text>
+          </svg>
+        </div>
+
+        <h3>Интерактивная ментальная карта: Основные приёмы отделки древесины</h3>
+        <p style="font-size: 0.92rem;">Нажимай на узлы карты, чтобы разобрать назначение и материалы каждого способа:</p>
+
+        <div class="mindmap-grid" id="finishMindmap">
+          <button class="mm-node active" onclick="showFinishNode('sand', this)">
+            <div class="mm-node-title">1. Шлифование</div>
+            <div class="mm-node-sub">Выравнивание шкуркой</div>
+          </button>
+          <button class="mm-node" onclick="showFinishNode('stain', this)">
+            <div class="mm-node-title">2. Морение (тонирование)</div>
+            <div class="mm-node-sub">Оттенок без скрытия узора</div>
+          </button>
+          <button class="mm-node" onclick="showFinishNode('clear', this)">
+            <div class="mm-node-title">3. Прозрачная отделка</div>
+            <div class="mm-node-sub">Лак, масло, воск</div>
+          </button>
+          <button class="mm-node" onclick="showFinishNode('opaque', this)">
+            <div class="mm-node-title">4. Непрозрачная отделка</div>
+            <div class="mm-node-sub">Эмали и краски</div>
+          </button>
+        </div>
+
+        <div class="callout" id="finishNodeDetail"></div>
+
+        <div class="interactive-zone">
+          <div class="interactive-title">Мини-проверка: Виды отделки и подготовка</div>
+          <div id="m1Container"></div>
+          <button class="btn btn-sm" onclick="checkM1()">Проверить ответы</button>
+          <div class="feedback" id="m1Feedback"></div>
+        </div>
+
+        <div class="nav-footer">
+          <button class="btn btn-secondary" onclick="goToStep(0)">← Назад</button>
+          <button class="btn" onclick="goToStep(2)">Дальше: Декорирование древесины →</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ШАГ 2: ДЕКОРИРОВАНИЕ ДРЕВЕСИНЫ -->
+    <section class="module" id="step-2">
+      <div class="card">
+        <span class="time-tag">Модуль 2 • Рекомендуемое время: 12 минут</span>
+        <h2>2. Художественное декорирование изделий из древесины</h2>
+        <p><strong>Декорирование</strong> — это художественное украшение деревянного изделия орнаментами, рисунками или рельефными узорами. Существует несколько классических техник, доступных даже начинающему мастеру:</p>
+
+        <div class="interactive-zone">
+          <div class="interactive-title">Интерактивный SVG-атлас: 4 техники декорирования древесины</div>
+          <p style="font-size: 0.92rem;">Переключай способы декорирования ниже, чтобы рассмотреть образцы на деревянной табличке и узнать нужные инструменты:</p>
+
+          <div class="sort-buttons" style="justify-content: center; margin-bottom: 10px;" id="decorTabs">
+            <button class="choice-btn selected" onclick="showDecorDemo('pyro', this)">1. Выжигание (пирография)</button>
+            <button class="choice-btn" onclick="showDecorDemo('paint', this)">2. Художественная роспись</button>
+            <button class="choice-btn" onclick="showDecorDemo('carve', this)">3. Резьба по дереву</button>
+            <button class="choice-btn" onclick="showDecorDemo('decoupage', this)">4. Декупаж и аппликация</button>
+          </div>
+
+          <div class="svg-box" id="decorDemoSvg"></div>
+          <div class="info-box" id="decorDemoDesc"></div>
+
+          <hr style="margin: 18px 0; border: none; border-top: 1px solid var(--border);" />
+
+          <div class="interactive-title">Тренажёр: Сопоставь инструмент и описание с техникой декорирования</div>
+          <div id="m2Container"></div>
+          <button class="btn btn-sm" onclick="checkM2()">Проверить сопоставление</button>
+          <div class="feedback" id="m2Feedback"></div>
+        </div>
+
+        <div class="nav-footer">
+          <button class="btn btn-secondary" onclick="goToStep(1)">← Назад</button>
+          <button class="btn" onclick="goToStep(3)">Дальше: Виртуальная мастерская и ТБ →</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ШАГ 3: ВИРТУАЛЬНАЯ МАСТЕРСКАЯ И ПРАВИЛА ТБ -->
+    <section class="module" id="step-3">
+      <div class="card">
+        <span class="time-tag">Модуль 3 • Рекомендуемое время: 14 минут</span>
+        <h2>3. Практикум: Виртуальная мастерская отделки и правила ТБ</h2>
+
+        <div class="callout danger">
+          <strong>Важные правила техники безопасности при отделке и декорировании:</strong><br />
+          1. <strong>При шлифовании:</strong> не сдувай древесную пыль ртом (может попасть в глаза и лёгкие) — сметай её щёткой-смёткой.<br />
+          2. <strong>При выжигании:</strong> включай электровыжигатель только с разрешения учителя, ставь нагретую ручку на <em>несгораемую подставку</em>, не касайся раскалённого пера руками, каждые 15–20 минут выключай прибор на 2–3 минуты для охлаждения и проветривай комнату.<br />
+          3. <strong>При лакировании и окрашивании:</strong> работай в хорошо проветриваемом помещении вдали от огня; руки и кисти после работы тщательно мой.
+        </div>
+
+        <div class="interactive-zone">
+          <div class="interactive-title">Практикум 3.1: Выполни 2 заказа в виртуальной мастерской (SVG)</div>
+          <p style="font-size: 0.92rem;">Переключай заказы, выбирай способ шлифования, декор и защитное покрытие, наблюдая, как меняется деревянная заготовка на верстаке:</p>
+
+          <div class="mission-badges">
+            <span class="m-badge" id="badgeOrd1">Заказ 1 (Панно): не выполнен</span>
+            <span class="m-badge" id="badgeOrd2">Заказ 2 (Ящик): не выполнен</span>
+          </div>
+
+          <div class="sort-buttons" style="margin-bottom: 12px;" id="ordTabs">
+            <button class="choice-btn selected" onclick="selectWorkOrder(1, this)">Заказ 1: Подарочное панно</button>
+            <button class="choice-btn" onclick="selectWorkOrder(2, this)">Заказ 2: Ящик для инструментов</button>
+          </div>
+
+          <div class="callout" id="workOrderDesc" style="margin-top: 0;"></div>
+
+          <div class="workshop-grid">
+            <div>
+              <div style="font-weight: 700; font-size: 0.9rem; margin-bottom: 6px;">1. Шлифование заготовки:</div>
+              <div class="sort-buttons" style="margin-bottom: 12px;" id="wsSandBtns">
+                <button class="choice-btn selected" onclick="setWs('sand', 'none', this)">Без шлифовки</button>
+                <button class="choice-btn" onclick="setWs('sand', 'across', this)">Поперёк волокон</button>
+                <button class="choice-btn" onclick="setWs('sand', 'along', this)">Вдоль волокон</button>
+              </div>
+
+              <div style="font-weight: 700; font-size: 0.9rem; margin-bottom: 6px;">2. Декорирование:</div>
+              <div class="sort-buttons" style="margin-bottom: 12px;" id="wsDecorBtns">
+                <button class="choice-btn selected" onclick="setWs('decor', 'none', this)">Без декора</button>
+                <button class="choice-btn" onclick="setWs('decor', 'pyro', this)">Выжигание</button>
+                <button class="choice-btn" onclick="setWs('decor', 'paint', this)">Роспись</button>
+              </div>
+
+              <div style="font-weight: 700; font-size: 0.9rem; margin-bottom: 6px;">3. Защитное покрытие:</div>
+              <div class="sort-buttons" style="margin-bottom: 14px;" id="wsCoatBtns">
+                <button class="choice-btn selected" onclick="setWs('coat', 'none', this)">Без покрытия</button>
+                <button class="choice-btn" onclick="setWs('coat', 'lacquer', this)">Прозрачный лак</button>
+                <button class="choice-btn" onclick="setWs('coat', 'enamel', this)">Непрозрачная эмаль</button>
+              </div>
+
+              <button class="btn btn-sm btn-success" onclick="checkWorkOrder()">Сдать готовое изделие</button>
+              <div class="feedback" id="m3aFeedback"></div>
+            </div>
+
+            <div>
+              <div class="svg-box" style="margin-top: 0;" id="workshopSvg"></div>
+              <div class="telemetry-panel" id="workshopTelemetry"></div>
+            </div>
+          </div>
+
+          <hr style="margin: 20px 0; border: none; border-top: 1px solid var(--border);" />
+
+          <div class="interactive-title">Практикум 3.2: Собери правильную последовательность декорирования и отделки панно</div>
+          <p style="font-size: 0.92rem;">Нажимай на карточки этапов в правильном порядке от 1-го до 5-го:</p>
+
+          <div class="order-pool" id="orderPool"></div>
+          <div id="orderSlots">
+            <div class="order-slot" id="slot-0">Этап 1: ...</div>
+            <div class="order-slot" id="slot-1">Этап 2: ...</div>
+            <div class="order-slot" id="slot-2">Этап 3: ...</div>
+            <div class="order-slot" id="slot-3">Этап 4: ...</div>
+            <div class="order-slot" id="slot-4">Этап 5: ...</div>
+          </div>
+
+          <div style="margin-top: 10px; display: flex; gap: 8px; flex-wrap: wrap;">
+            <button class="btn btn-sm btn-secondary" onclick="resetOrder()">Сбросить</button>
+            <button class="btn btn-sm" onclick="checkOrder()">Проверить порядок этапов</button>
+          </div>
+          <div class="feedback" id="m3bFeedback"></div>
+        </div>
+
+        <div class="nav-footer">
+          <button class="btn btn-secondary" onclick="goToStep(2)">← Назад</button>
+          <button class="btn" onclick="goToStep(4)">Перейти к итоговому контролю →</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ШАГ 4: ИТОГОВЫЙ КОНТРОЛЬ -->
+    <section class="module" id="step-4">
+      <div class="card">
+        <span class="time-tag">Модуль 4 • Рекомендуемое время: 8 минут</span>
+        <h2>4. Итоговый контроль знаний</h2>
+        <p>Ответь на 8 вопросов по всем разделам урока. После проверки ты увидишь пояснения к ошибочным ответам и получишь именную карточку с оценкой.</p>
+
+        <div id="finalQuizContainer"></div>
+
+        <button class="btn btn-success" style="width: 100%; margin-top: 10px;" onclick="finishLesson()">Завершить урок и получить оценку</button>
+
+        <div id="certificateSection" style="display: none;">
+          <div class="cert-box">
+            <div style="font-size: 0.88rem; text-transform: uppercase; letter-spacing: 1px; color: var(--text-muted); font-weight: 700;">
+              Карточка прохождения урока • Труд (технология) 5 класс
+            </div>
+            <div class="cert-date-badge">Дата урока: 30 ноября 2026 г. (30.11.2026)</div>
+            <h2 id="certStudentName" style="margin: 8px 0; color: var(--text);">Ученик 5 класса</h2>
+            <p style="margin-bottom: 4px;">Тема: «Технологии отделки изделий из древесины. Декорирование древесины»</p>
+            <div class="cert-grade" id="certGradeText">Оценка: 5 (Отлично)</div>
+            <p id="certStats" style="font-weight: 600;"></p>
+            <p id="certPracticeSummary" style="font-size: 0.9rem; color: var(--text-muted);"></p>
+            <p id="certCode" style="font-family: monospace; font-size: 0.9rem; color: var(--text-muted); margin-top: 4px;"></p>
+            <div class="callout success" style="text-align: left; margin-top: 12px;">
+              Сделай скриншот этой карточки и отправь учителю для выставления оценки в журнал!
+            </div>
+          </div>
+        </div>
+
+        <div class="nav-footer">
+          <button class="btn btn-secondary" onclick="goToStep(3)">← Вернуться в мастерскую</button>
+          <button class="btn btn-secondary btn-sm" onclick="resetAll()">Пройти заново</button>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <script>
+    // --- СОСТОЯНИЕ УРОКА ---
+    const state = {
+      currentStep: 0,
+      completedSteps: [false, false, false, false, false],
+      secondsElapsed: 0,
+      studentName: "",
+      currentOrder: 1,
+      ws: { sand: "none", decor: "none", coat: "none" },
+      ordSolved: { 1: false, 2: false },
+      m3aDone: false,
+      m3bDone: false
+    };
+
+    // --- ТАЙМЕР ---
+    setInterval(() => {
+      state.secondsElapsed++;
+      const m = String(Math.floor(state.secondsElapsed / 60)).padStart(2, "0");
+      const s = String(state.secondsElapsed % 60).padStart(2, "0");
+      document.getElementById("timerDisplay").textContent = `Время: ${m}:${s} / 45:00`;
+    }, 1000);
+
+    // --- НАВИГАЦИЯ ---
+    function goToStep(idx) {
+      document.querySelectorAll(".module").forEach((el, i) => el.classList.toggle("active", idx === i));
+      document.querySelectorAll(".nav-pill").forEach((pill, i) => {
+        pill.classList.toggle("active", idx === i);
+        pill.classList.toggle("done", state.completedSteps[i]);
+      });
+      state.currentStep = idx;
+      updateProgress();
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+
+    function markStepDone(idx) {
+      state.completedSteps[idx] = true;
+      const pills = document.querySelectorAll(".nav-pill");
+      if (pills[idx]) pills[idx].classList.add("done");
+      updateProgress();
+    }
+
+    function updateProgress() {
+      const done = state.completedSteps.filter(Boolean).length;
+      const pct = Math.min(100, Math.round((done / 4) * 100));
+      document.getElementById("progressBar").style.width = `${pct}%`;
+    }
+
+    function startLesson() {
+      const val = document.getElementById("studentNameInput").value.trim();
+      state.studentName = val || "Ученик 5 класса";
+      markStepDone(0);
+      goToStep(1);
+    }
+
+    // --- УНИВЕРСАЛЬНЫЙ РЕНДЕР ТРЕНАЖЁРОВ ---
+    const sortStorage = { m1Container: {}, m2Container: {} };
+
+    function buildSortModule(containerId, items, options) {
+      const box = document.getElementById(containerId);
+      box.innerHTML = "";
+      items.forEach((item, idx) => {
+        const div = document.createElement("div");
+        div.className = "sort-item";
+        div.innerHTML = `
+          <div class="sort-item-text"><strong>${idx + 1}.</strong> ${item.text}</div>
+          <div class="sort-buttons" id="${containerId}-btns-${idx}">
+            ${options.map(opt => `
+              <button class="choice-btn" onclick="selectSortOption('${containerId}', ${idx}, '${opt}', this)">${opt}</button>
+            `).join("")}
+          </div>
+        `;
+        box.appendChild(div);
+      });
+    }
+
+    function selectSortOption(containerId, idx, opt, btn) {
+      sortStorage[containerId][idx] = opt;
+      const group = document.getElementById(`${containerId}-btns-${idx}`);
+      group.querySelectorAll(".choice-btn").forEach(b => b.classList.remove("selected", "correct", "wrong"));
+      btn.classList.add("selected");
+    }
+
+    function evaluateSortModule(containerId, items, feedbackId, onSuccess) {
+      let ok = 0;
+      items.forEach((item, idx) => {
+        const group = document.getElementById(`${containerId}-btns-${idx}`);
+        const chosen = sortStorage[containerId][idx];
+        group.querySelectorAll(".choice-btn").forEach(b => {
+          b.classList.remove("selected", "correct", "wrong");
+          if (b.textContent === chosen) {
+            if (chosen === item.answer) {
+              b.classList.add("correct");
+              ok++;
+            } else {
+              b.classList.add("wrong");
+            }
+          }
+        });
+      });
+      const fb = document.getElementById(feedbackId);
+      if (ok === items.length) {
+        fb.style.color = "var(--success)";
+        fb.textContent = `Отлично! Все ${ok} из ${items.length} ответов верны!`;
+        if (onSuccess) onSuccess();
+      } else {
+        fb.style.color = "var(--warning)";
+        fb.textContent = `Правильно: ${ok} из ${items.length}. Исправь выделенные красным пункты.`;
+      }
+    }
+
+    // --- МОДУЛЬ 1: МЕНТАЛЬНАЯ КАРТА ОТДЕЛКИ ---
+    const finishDetails = {
+      sand: "<strong>1. Шлифование:</strong> обязательная подготовка древесины перед любой отделкой. Выполняется шлифовальной шкуркой (наждачной бумагой) на ровном бруске <em>строго вдоль волокон</em> — сначала крупнозернистой, затем мелкозернистой. Убирает заусенцы и неровности.",
+      stain: "<strong>2. Морение (тонирование):</strong> пропитка светлой древесины (например, сосны или берёзы) специальным составом — <em>морилкой</em>. Придаёт дереву благородный оттенок дуба, ореха или красного дерева, но полностью сохраняет видимой природную текстуру.",
+      clear: "<strong>3. Прозрачная отделка (лакирование, пропитка маслом, вощение):</strong> создаёт защитную плёнку, сквозь которую отлично виден красивый естественный рисунок древесины. Для кухонных разделочных досок вместо лака используют безопасное пищевое масло или пчелиный воск.",
+      opaque: "<strong>4. Непрозрачная (укрывная) отделка:</strong> окрашивание масляными, акриловыми красками и эмалями (предварительно поверхность шпаклюют и грунтуют). Полностью <em>скрывает текстуру</em>, сучки и мелкие дефекты древесины, надёжно защищая её от влаги."
+    };
+
+    function showFinishNode(key, btn) {
+      document.querySelectorAll("#finishMindmap .mm-node").forEach(el => el.classList.remove("active"));
+      if (btn) btn.classList.add("active");
+      document.getElementById("finishNodeDetail").innerHTML = finishDetails[key];
+    }
+    showFinishNode("sand");
+
+    const m1Data = [
+      { text: "Покрытие заготовки прозрачным лаком или маслом, при котором природный рисунок волокон остаётся хорошо виден", answer: "Прозрачная отделка" },
+      { text: "Окрашивание эмалью, полностью скрывающее тёмные сучки и мелкие недостатки доски", answer: "Непрозрачная отделка" },
+      { text: "Выравнивание поверхности шлифовальной шкуркой строго вдоль волокон", answer: "Шлифование" },
+      { text: "Придание светлой берёзе или сосне тёмного оттенка дуба или ореха с сохранением текстуры", answer: "Морение (тонирование)" }
+    ];
+    buildSortModule("m1Container", m1Data, [
+      "Шлифование",
+      "Морение (тонирование)",
+      "Прозрачная отделка",
+      "Непрозрачная отделка"
+    ]);
+    function checkM1() {
+      evaluateSortModule("m1Container", m1Data, "m1Feedback", () => markStepDone(1));
+    }
+
+    // --- МОДУЛЬ 2: SVG-АТЛАС ТЕХНИК ДЕКОРИРОВАНИЯ ---
+    function showDecorDemo(type, btn) {
+      if (btn) {
+        document.getElementById("decorTabs").querySelectorAll(".choice-btn").forEach(b => b.classList.remove("selected"));
+        btn.classList.add("selected");
+      }
+      const svgOut = document.getElementById("decorDemoSvg");
+      const descOut = document.getElementById("decorDemoDesc");
+
+      if (type === "pyro") {
+        svgOut.innerHTML = `
+          <svg viewBox="0 0 380 155" style="max-width:380px;">
+            <rect x="40" y="18" width="300" height="118" rx="14" fill="#fde68a" stroke="#92400e" stroke-width="3" />
+            <path d="M 46 42 Q 190 34 334 42 M 46 82 Q 190 90 334 82 M 46 116 Q 190 108 334 116" fill="none" stroke="#eab308" stroke-width="1.5" />
+            <!-- Выжженная рамка и солнце -->
+            <rect x="54" y="30" width="272" height="94" rx="8" fill="none" stroke="#451a03" stroke-width="2.2" stroke-dasharray="7,4" />
+            <circle cx="190" cy="77" r="22" fill="none" stroke="#451a03" stroke-width="3.2" />
+            <circle cx="190" cy="77" r="10" fill="#78350f" />
+            <line x1="190" y1="42" x2="190" y2="52" stroke="#451a03" stroke-width="3" />
+            <line x1="190" y1="102" x2="190" y2="112" stroke="#451a03" stroke-width="3" />
+            <line x1="155" y1="77" x2="165" y2="77" stroke="#451a03" stroke-width="3" />
+            <line x1="215" y1="77" x2="225" y2="77" stroke="#451a03" stroke-width="3" />
+            <line x1="166" y1="53" x2="173" y2="60" stroke="#451a03" stroke-width="2.6" />
+            <line x1="207" y1="94" x2="214" y2="101" stroke="#451a03" stroke-width="2.6" />
+            <line x1="214" y1="53" x2="207" y2="60" stroke="#451a03" stroke-width="2.6" />
+            <line x1="173" y1="94" x2="166" y2="101" stroke="#451a03" stroke-width="2.6" />
+          </svg>
+        `;
+        descOut.innerHTML = "<strong>1. Выжигание по дереву (пирография):</strong> нанесение рисунка на светлую гладкую древесину (липа, берёза, фанера) раскалённым металлическим пером <em>электровыжигателя</em> (или лазерным гравёром). Рисунок предварительно переводят через копировальную бумагу.";
+      } else if (type === "paint") {
+        svgOut.innerHTML = `
+          <svg viewBox="0 0 380 155" style="max-width:380px;">
+            <rect x="40" y="18" width="300" height="118" rx="14" fill="#fef3c7" stroke="#b45309" stroke-width="3" />
+            <!-- Народная роспись (ягоды и листья) -->
+            <path d="M 85 95 Q 190 40 295 95" fill="none" stroke="#15803d" stroke-width="4" />
+            <ellipse cx="135" cy="70" rx="22" ry="10" transform="rotate(-25 135 70)" fill="#16a34a" stroke="#14532d" stroke-width="1.5" />
+            <ellipse cx="245" cy="70" rx="22" ry="10" transform="rotate(25 245 70)" fill="#16a34a" stroke="#14532d" stroke-width="1.5" />
+            <circle cx="190" cy="64" r="14" fill="#dc2626" stroke="#991b1b" stroke-width="2" />
+            <circle cx="172" cy="82" r="11" fill="#ef4444" stroke="#991b1b" stroke-width="1.8" />
+            <circle cx="208" cy="82" r="11" fill="#ef4444" stroke="#991b1b" stroke-width="1.8" />
+            <circle cx="186" cy="59" r="3.5" fill="#fde047" />
+            <circle cx="169" cy="78" r="3" fill="#fde047" />
+            <circle cx="205" cy="78" r="3" fill="#fde047" />
+          </svg>
+        `;
+        descOut.innerHTML = "<strong>2. Художественная роспись:</strong> украшение деревянной поверхности цветными красками (гуашью, акрилом, темперой) с помощью кистей. В России знамениты <em>хохломская</em> и <em>городецкая</em> росписи. После высыхания красок изделие обязательно покрывают прозрачным лаком.";
+      } else if (type === "carve") {
+        svgOut.innerHTML = `
+          <svg viewBox="0 0 380 155" style="max-width:380px;">
+            <rect x="40" y="18" width="300" height="118" rx="14" fill="#fcd34d" stroke="#78350f" stroke-width="3" />
+            <!-- Геометрическая резьба (треугольные выемки) -->
+            <g transform="translate(80, 48)">
+              <polygon points="0,30 30,0 30,30" fill="#b45309" />
+              <polygon points="30,0 60,30 30,30" fill="#d97706" />
+              <polygon points="0,30 30,60 30,30" fill="#78350f" />
+              <polygon points="60,30 30,60 30,30" fill="#92400e" />
+            </g>
+            <g transform="translate(160, 48)">
+              <polygon points="0,30 30,0 30,30" fill="#b45309" />
+              <polygon points="30,0 60,30 30,30" fill="#d97706" />
+              <polygon points="0,30 30,60 30,30" fill="#78350f" />
+              <polygon points="60,30 30,60 30,30" fill="#92400e" />
+            </g>
+            <g transform="translate(240, 48)">
+              <polygon points="0,30 30,0 30,30" fill="#b45309" />
+              <polygon points="30,0 60,30 30,30" fill="#d97706" />
+              <polygon points="0,30 30,60 30,30" fill="#78350f" />
+              <polygon points="60,30 30,60 30,30" fill="#92400e" />
+            </g>
+          </svg>
+        `;
+        descOut.innerHTML = "<strong>3. Резьба по дереву:</strong> вырезание объёмного или углублённого узора специальными острыми инструментами — <em>стамесками и ножом-косяком</em>. Для 5–7 классов чаще всего изучают <em>геометрическую</em> (узоры из треугольников и ромбов) и <em>контурную</em> резьбу по мягкой липе.";
+      } else {
+        svgOut.innerHTML = `
+          <svg viewBox="0 0 380 155" style="max-width:380px;">
+            <rect x="40" y="18" width="300" height="118" rx="14" fill="#fde68a" stroke="#92400e" stroke-width="3" />
+            <!-- Аппликация / мозаика шпоном -->
+            <rect x="75" y="34" width="230" height="86" rx="8" fill="#ffffff" stroke="#0f766e" stroke-width="2" stroke-dasharray="5,3" />
+            <polygon points="110,104 165,48 220,104" fill="#0f766e" />
+            <polygon points="180,104 225,58 270,104" fill="#14b8a6" />
+            <circle cx="255" cy="54" r="12" fill="#f59e0b" />
+          </svg>
+        `;
+        descOut.innerHTML = "<strong>4. Декупаж и аппликация (мозаика):</strong> наклеивание на подготовленную деревянную основу вырезанных изображений из тонких салфеток (<em>декупаж</em>) или кусочков цветного древесного шпона (<em>маркетри / аппликация</em>) на клей ПВА с последующей защитой лаком.";
+      }
+    }
+    showDecorDemo("pyro");
+
+    const m2Data = [
+      { text: "Нанесение тёмного контурного рисунка с помощью нагретого пера электровыжигателя", answer: "Выжигание (пирография)" },
+      { text: "Вырезание геометрических треугольных выемок ножом-косяком и стамесками", answer: "Резьба по дереву" },
+      { text: "Наклеивание тонкого рисунка-салфетки на клей ПВА и закрепление его слоями лака", answer: "Декупаж" },
+      { text: "Украшение шкатулки цветными акриловыми или гуашевыми красками при помощи кистей", answer: "Художественная роспись" }
+    ];
+    buildSortModule("m2Container", m2Data, [
+      "Выжигание (пирография)",
+      "Художественная роспись",
+      "Резьба по дереву",
+      "Декупаж"
+    ]);
+    function checkM2() {
+      evaluateSortModule("m2Container", m2Data, "m2Feedback", () => markStepDone(2));
+    }
+
+    // --- МОДУЛЬ 3.1: ВИРТУАЛЬНАЯ МАСТЕРСКАЯ ОТДЕЛКИ (SVG) ---
+    const workOrders = {
+      1: {
+        desc: "<strong>Заказ 1 — Подарочное панно:</strong> нужно тщательно подготовить гладкую поверхность без царапин, <strong>сохранить видимым природный рисунок (текстуру)</strong> дерева, украсить его <strong>выжженным узором</strong> и защитить от влаги и пыли.",
+        need: { sand: "along", decor: "pyro", coat: "lacquer" },
+        okMsg: "Превосходно! Заказ 1 сдан: гладкое панно с природной текстурой, чётким выжиганием и защитным прозрачным лаком!"
+      },
+      2: {
+        desc: "<strong>Заказ 2 — Ящик для инструментов:</strong> на сосновой доске есть тёмные сучки и пятна. Нужно сделать поверхность идеально гладкой, <strong>полностью скрыть дефекты и текстуру</strong> укрывным покрытием (художественный декор не требуется) и защитить ящик от сырости.",
+        need: { sand: "along", decor: "none", coat: "enamel" },
+        okMsg: "Отлично! Заказ 2 сдан: заготовка отшлифована вдоль волокон и надёжно защищена непрозрачной эмалью, скрывшей все сучки!"
+      }
+    };
+
+    function selectWorkOrder(num, btn) {
+      state.currentOrder = num;
+      if (btn) {
+        document.getElementById("ordTabs").querySelectorAll(".choice-btn").forEach(b => b.classList.remove("selected"));
+        btn.classList.add("selected");
+      }
+      document.getElementById("workOrderDesc").innerHTML = workOrders[num].desc;
+      document.getElementById("m3aFeedback").textContent = "";
+      renderWorkshopSvg();
+    }
+
+    function setWs(key, val, btn) {
+      state.ws[key] = val;
+      const map = { sand: "wsSandBtns", decor: "wsDecorBtns", coat: "wsCoatBtns" };
+      document.getElementById(map[key]).querySelectorAll(".choice-btn").forEach(b => b.classList.remove("selected"));
+      btn.classList.add("selected");
+      document.getElementById("m3aFeedback").textContent = "";
+      renderWorkshopSvg();
+    }
+
+    function renderWorkshopSvg() {
+      const { sand, decor, coat } = state.ws;
+      const isOpaque = coat === "enamel";
+      const baseFill = isOpaque ? "#0f766e" : (coat === "lacquer" ? "#f59e0b" : "#fde68a");
+      const borderCol = isOpaque ? "#115e59" : "#92400e";
+
+      let svg = `<svg viewBox="0 0 340 190" style="max-width:340px;">`;
+      // Поверхность верстака
+      svg += `<rect x="10" y="155" width="320" height="22" rx="4" fill="#d6d3d1" />`;
+      // Деревянная доска
+      svg += `<rect x="40" y="25" width="260" height="122" rx="12" fill="${baseFill}" stroke="${borderCol}" stroke-width="3" />`;
+
+      // Текстура волокон и сучки (видны, если НЕ эмаль)
+      if (!isOpaque) {
+        svg += `<path d="M 46 52 Q 170 42 294 52 M 46 86 Q 170 96 294 86 M 46 122 Q 170 112 294 122" fill="none" stroke="#b45309" stroke-opacity="0.45" stroke-width="2" />`;
+        svg += `<ellipse cx="88" cy="54" rx="11" ry="6" fill="#92400e" fill-opacity="0.55" />`;
+        svg += `<ellipse cx="256" cy="118" rx="9" ry="5" fill="#92400e" fill-opacity="0.55" />`;
+      }
+
+      // Дефекты плохого шлифования
+      if (sand === "none") {
+        svg += `<polyline points="40,35 32,42 40,48" fill="none" stroke="#b45309" stroke-width="2" />`;
+        svg += `<polyline points="300,98 308,104 300,111" fill="none" stroke="#b45309" stroke-width="2" />`;
+        svg += `<text x="170" y="18" font-size="11" font-weight="bold" text-anchor="middle" fill="#dc2626">⚠ Заготовка шершавая (есть заусенцы)</text>`;
+      } else if (sand === "across") {
+        for (let sx = 68; sx <= 272; sx += 34) {
+          svg += `<line x1="${sx}" y1="30" x2="${sx}" y2="142" stroke="#dc2626" stroke-opacity="0.65" stroke-width="2.2" stroke-dasharray="5,3" />`;
+        }
+        svg += `<text x="170" y="18" font-size="11" font-weight="bold" text-anchor="middle" fill="#dc2626">⚠ Ошибка: глубокие царапины поперёк волокон!</text>`;
+      } else {
+        svg += `<text x="170" y="18" font-size="11" font-weight="bold" text-anchor="middle" fill="#059669">✓ Поверхность гладко отшлифована вдоль волокон</text>`;
+      }
+
+      // Декорирование (поверх доски, но эмаль перекроет выжигание предупреждением)
+      if (decor === "pyro") {
+        const pyroCol = isOpaque ? "#0f172a" : "#451a03";
+        svg += `<g opacity="${isOpaque ? '0.28' : '1'}">
+          <circle cx="170" cy="86" r="24" fill="none" stroke="${pyroCol}" stroke-width="3" />
+          <polygon points="170,66 177,80 192,86 177,92 170,106 163,92 148,86 163,80" fill="none" stroke="${pyroCol}" stroke-width="2.5" />
+          <rect x="54" y="37" width="232" height="98" rx="7" fill="none" stroke="${pyroCol}" stroke-width="2" stroke-dasharray="6,4" />
+        </g>`;
+      } else if (decor === "paint") {
+        svg += `<g>
+          <path d="M 110 102 Q 170 55 230 102" fill="none" stroke="#16a34a" stroke-width="4" />
+          <circle cx="170" cy="76" r="13" fill="#dc2626" stroke="#ffffff" stroke-width="1.5" />
+          <circle cx="152" cy="92" r="10" fill="#facc15" stroke="#b45309" stroke-width="1.5" />
+          <circle cx="188" cy="92" r="10" fill="#facc15" stroke="#b45309" stroke-width="1.5" />
+        </g>`;
+      }
+
+      // Глянцевый блик от лака
+      if (coat === "lacquer") {
+        svg += `<polygon points="62,28 96,28 58,144 44,144" fill="#ffffff" fill-opacity="0.32" />`;
+        svg += `<polygon points="112,28 124,28 86,144 74,144" fill="#ffffff" fill-opacity="0.22" />`;
+      }
+
+      svg += `</svg>`;
+      document.getElementById("workshopSvg").innerHTML = svg;
+
+      const sText = { none: "Не выполнена (занозы)", across: "Поперёк (царапины!)", along: "Вдоль волокон (идеально)" };
+      const dText = { none: "Отсутствует", pyro: "Выжигание", paint: "Роспись красками" };
+      const cText = { none: "Нет (боится влаги)", lacquer: "Прозрачный лак (текстура видна)", enamel: "Непрозрачная эмаль (сучки скрыты)" };
+
+      document.getElementById("workshopTelemetry").innerHTML = `
+        <div><strong>Подготовка:</strong> ${sText[sand]}</div>
+        <div><strong>Декор:</strong> ${dText[decor]}</div>
+        <div><strong>Покрытие:</strong> ${cText[coat]}</div>
+      `;
+    }
+
+    function checkWorkOrder() {
+      const ord = workOrders[state.currentOrder];
+      const fb = document.getElementById("m3aFeedback");
+      const errs = [];
+
+      if (state.ws.sand !== ord.need.sand) {
+        errs.push("заготовку всегда нужно шлифовать строго вдоль волокон");
+      }
+      if (state.ws.decor !== ord.need.decor) {
+        errs.push(state.currentOrder === 1 ? "по заказу требуется выжигание" : "для ящика для инструментов художественный декор не требуется");
+      }
+      if (state.ws.coat !== ord.need.coat) {
+        errs.push(state.currentOrder === 1 ? "выбери прозрачный лак, чтобы сохранить текстуру и защитить панно" : "выбери непрозрачную эмаль, чтобы скрыть сучки и защитить дерево от сырости");
+      }
+
+      if (errs.length === 0) {
+        state.ordSolved[state.currentOrder] = true;
+        const b = document.getElementById(`badgeOrd${state.currentOrder}`);
+        b.classList.add("solved");
+        b.textContent = b.textContent.replace("не выполнен", "выполнен ✓");
+        fb.style.color = "var(--success)";
+        fb.textContent = ord.okMsg;
+        if (state.ordSolved[1] && state.ordSolved[2]) {
+          state.m3aDone = true;
+          if (state.m3aDone && state.m3bDone) markStepDone(3);
+        }
+      } else {
+        fb.style.color = "var(--danger)";
+        fb.textContent = "Нужно исправить: " + errs.join("; ") + ".";
+      }
+    }
+    selectWorkOrder(1);
+
+    // --- МОДУЛЬ 3.2: КОНСТРУКТОР ЭТАПОВ ОТДЕЛКИ ПАННО ---
+    const orderSteps = [
+      { id: "w1", label: "Отшлифовать деревянную заготовку шкуркой строго вдоль волокон" },
+      { id: "w2", label: "Смести древесную пыль щёткой-смёткой (не сдувая ртом)" },
+      { id: "w3", label: "Перевести выбранный рисунок через копировальную бумагу и выполнить выжигание" },
+      { id: "w4", label: "Нанести защитный слой прозрачного лака в проветриваемом помещении" },
+      { id: "w5", label: "Полностью просушить готовое панно и проверить качество поверхности" }
+    ];
+    const correctSequence = ["w1", "w2", "w3", "w4", "w5"];
+    let userSequence = [];
+
+    function initOrder() {
+      const pool = document.getElementById("orderPool");
+      pool.innerHTML = "";
+      const shuffled = [...orderSteps].sort(() => Math.random() - 0.5);
+      shuffled.forEach(item => {
+        pool.innerHTML += `<button class="order-chip" id="chip-${item.id}" onclick="pickOrderStep('${item.id}', '${item.label}')">${item.label}</button>`;
+      });
+    }
+
+    function pickOrderStep(id, label) {
+      if (userSequence.length >= 5 || userSequence.includes(id)) return;
+      userSequence.push(id);
+      document.getElementById(`chip-${id}`).style.display = "none";
+      const idx = userSequence.length - 1;
+      const slot = document.getElementById(`slot-${idx}`);
+      slot.classList.add("filled");
+      slot.textContent = `Этап ${idx + 1}: ${label}`;
+    }
+
+    function resetOrder() {
+      userSequence = [];
+      document.querySelectorAll(".order-chip").forEach(el => el.style.display = "inline-block");
+      for (let i = 0; i < 5; i++) {
+        const slot = document.getElementById(`slot-${i}`);
+        slot.classList.remove("filled");
+        slot.style.borderColor = "";
+        slot.textContent = `Этап ${i + 1}: ...`;
+      }
+      document.getElementById("m3bFeedback").textContent = "";
+    }
+
+    function checkOrder() {
+      if (userSequence.length < 5) {
+        document.getElementById("m3bFeedback").style.color = "var(--warning)";
+        document.getElementById("m3bFeedback").textContent = "Сначала расставь все 5 этапов отделки!";
+        return;
+      }
+      let ok = 0;
+      for (let i = 0; i < 5; i++) {
+        const slot = document.getElementById(`slot-${i}`);
+        if (userSequence[i] === correctSequence[i]) {
+          slot.style.borderColor = "var(--success)";
+          ok++;
+        } else {
+          slot.style.borderColor = "var(--danger)";
+        }
+      }
+      const fb = document.getElementById("m3bFeedback");
+      if (ok === 5) {
+        state.m3bDone = true;
+        fb.style.color = "var(--success)";
+        fb.textContent = "Отлично! Технологическая последовательность отделки и декорирования выстроена абсолютно верно.";
+        if (state.m3aDone && state.m3bDone) markStepDone(3);
+      } else {
+        fb.style.color = "var(--danger)";
+        fb.textContent = "Есть ошибки (красные рамки). Вспомни: сначала шлифовка и уборка пыли, потом выжигание, затем лак и сушка.";
+      }
+    }
+    initOrder();
+
+    // --- МОДУЛЬ 4: ИТОГОВЫЙ ТЕСТ С РАЗБОРОМ ОШИБОК ---
+    const quizData = [
+      {
+        q: "1. Какие две главные задачи решает отделка изделий из древесины?",
+        options: [
+          "Защищает дерево от влаги и разрушения и придаёт изделию красивый внешний вид",
+          "Увеличивает вес доски в два раза",
+          "Заменяет распиливание и строгание"
+        ],
+        correct: 0,
+        explain: "Отделка защищает древесину от влаги, грязи и гниения, а также улучшает внешний вид изделия."
+      },
+      {
+        q: "2. В каком направлении нужно двигать шлифовальной шкуркой при зачистке деревянной детали?",
+        options: [
+          "Поперёк волокон",
+          "Строго вдоль волокон древесины",
+          "Направление не имеет значения"
+        ],
+        correct: 1,
+        explain: "Шлифование поперёк волокон оставляет глубокие царапины — шкурку всегда ведут вдоль волокон."
+      },
+      {
+        q: "3. Чем прозрачная отделка (лак, масло, воск) отличается от непрозрачной (краска, эмаль)?",
+        options: [
+          "Прозрачная отделка сохраняет видимой природную текстуру дерева, а непрозрачная полностью скрывает её",
+          "Прозрачная отделка не защищает от влаги",
+          "Непрозрачная отделка применяется только для металла"
+        ],
+        correct: 0,
+        explain: "Сквозь лак и масло виден природный рисунок древесины, а укрывная краска скрывает текстуру и мелкие дефекты."
+      },
+      {
+        q: "4. Как называется способ декорирования древесины с помощью нагретого пера электровыжигателя?",
+        options: ["Морение", "Пирография (выжигание)", "Декупаж"],
+        correct: 1,
+        explain: "Выжигание рисунка на дереве называется пирографией."
+      },
+      {
+        q: "5. Чем лучше всего обработать деревянную разделочную доску, которая будет соприкасаться с продуктами питания?",
+        options: [
+          "Пищевым растительным/минеральным маслом или пчелиным воском",
+          "Обычной строительной масляной краской",
+          "Клеем ПВА"
+        ],
+        correct: 0,
+        explain: "Для кухонной посуды и разделочных досок используют экологически безопасные пищевые масла и воск."
+      },
+      {
+        q: "6. Как правильно убирать древесную пыль со стола и заготовки после шлифования?",
+        options: [
+          "Сильно сдуть пыль ртом",
+          "Смести специальной щёткой-смёткой",
+          "Оставить пыль под слоем лака"
+        ],
+        correct: 1,
+        explain: "Сдувать пыль ртом опасно — мелкие частицы попадают в глаза и дыхательные пути; пользуются щёткой-смёткой."
+      },
+      {
+        q: "7. Почему при работе электровыжигателем каждые 15–20 минут необходимо делать перерыв и отключать прибор на 2–3 минуты?",
+        options: [
+          "Чтобы прибор не перегрелся и не вышел из строя, а также чтобы проветрить помещение от дыма",
+          "Чтобы рисунок сам стёрся с доски",
+          "Чтобы шкурка успела высохнуть"
+        ],
+        correct: 0,
+        explain: "Краткие перерывы защищают нагревательный элемент электровыжигателя от перегрева и берегут здоровье ученика."
+      },
+      {
+        q: "8. Когда нужно наносить прозрачный лак на панно с выжженным рисунком?",
+        options: [
+          "До шлифования и до выжигания",
+          "После завершения выжигания (лак защитит готовый рисунок и придаст блеск)",
+          "Вместо шлифования"
+        ],
+        correct: 1,
+        explain: "Выжигать по лаку категорически нельзя (выделяется едкий токсичный дым) — лак наносят только на готовый выжженный рисунок."
+      }
+    ];
+    const quizAnswers = {};
+
+    function renderQuiz() {
+      const box = document.getElementById("finalQuizContainer");
+      box.innerHTML = "";
+      quizData.forEach((item, qIdx) => {
+        const div = document.createElement("div");
+        div.className = "quiz-q";
+        div.innerHTML = `
+          <div><strong>${item.q}</strong></div>
+          <div id="quiz-opts-${qIdx}">
+            ${item.options.map((opt, oIdx) => `
+              <button class="quiz-opt" onclick="selectQuiz(${qIdx}, ${oIdx}, this)">${opt}</button>
+            `).join("")}
+          </div>
+          <div class="quiz-explain" id="quiz-exp-${qIdx}"><strong>Пояснение:</strong> ${item.explain}</div>
+        `;
+        box.appendChild(div);
+      });
+    }
+
+    function selectQuiz(qIdx, oIdx, btn) {
+      quizAnswers[qIdx] = oIdx;
+      const box = document.getElementById(`quiz-opts-${qIdx}`);
+      box.querySelectorAll(".quiz-opt").forEach(b => b.classList.remove("selected", "correct", "wrong"));
+      btn.classList.add("selected");
+    }
+
+    function finishLesson() {
+      if (Object.keys(quizAnswers).length < quizData.length) {
+        alert("Ответь на все 8 вопросов теста перед завершением урока!");
+        return;
+      }
+
+      let score = 0;
+      quizData.forEach((item, qIdx) => {
+        const chosen = quizAnswers[qIdx];
+        const box = document.getElementById(`quiz-opts-${qIdx}`);
+        const exp = document.getElementById(`quiz-exp-${qIdx}`);
+        box.querySelectorAll(".quiz-opt").forEach((b, oIdx) => {
+          b.classList.remove("selected", "correct", "wrong");
+          if (oIdx === item.correct) b.classList.add("correct");
+          else if (oIdx === chosen && chosen !== item.correct) b.classList.add("wrong");
+        });
+        if (chosen === item.correct) {
+          score++;
+          exp.style.display = "none";
+        } else {
+          exp.style.display = "block";
+        }
+      });
+
+      const pct = Math.round((score / quizData.length) * 100);
+      let grade = 2;
+      let label = "Нужно повторить тему";
+      if (score >= 7) { grade = 5; label = "Отлично"; }
+      else if (score >= 5) { grade = 4; label = "Хорошо"; }
+      else if (score >= 4) { grade = 3; label = "Удовлетворительно"; }
+
+      markStepDone(4);
+      const mins = Math.max(1, Math.round(state.secondsElapsed / 60));
+      const practiceDone = [state.completedSteps[1], state.completedSteps[2], state.completedSteps[3]].filter(Boolean).length;
+      const code = `TECH5-WOODDEC-301126-${score}${grade}`;
+
+      document.getElementById("certStudentName").textContent = state.studentName || "Ученик 5 класса";
+      document.getElementById("certGradeText").textContent = `Оценка: ${grade} (${label})`;
+      document.getElementById("certStats").textContent = `Тест: ${score} из ${quizData.length} (${pct}%) • Время работы: ~${mins} мин.`;
+      document.getElementById("certPracticeSummary").textContent = `Выполнено практических модулей: ${practiceDone} из 3`;
+      document.getElementById("certCode").textContent = `Код проверки: ${code}`;
+      document.getElementById("certificateSection").style.display = "block";
+      document.getElementById("certificateSection").scrollIntoView({ behavior: "smooth" });
+    }
+
+    function resetAll() {
+      if (confirm("Сбросить прогресс и пройти урок заново?")) {
+        location.reload();
+      }
+    }
+
+    renderQuiz();
+  </script>
+</body>
+</html>
